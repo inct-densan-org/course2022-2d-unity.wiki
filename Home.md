@@ -8,6 +8,6 @@
 | 2 | [Unityの基本構文](https://inct-densan.kibe.la/shared/entries/45bb8de9-5fc6-4201-958d-2143519b3752) |
 | 3 | [フィールドを作ろう](https://inct-densan.kibe.la/shared/entries/5e511338-5974-428a-9c9d-aa199ce6dfaa) |
 | 4 | [主人公の基本操作を実装しよう](https://inct-densan.kibe.la/shared/entries/54f6b365-e7f4-462f-803f-747e60ca0718) |
-| 5 | []() |
+| 5 | [敵を実装しよう](https://inct-densan.kibe.la/shared/entries/bf95cf27-35ef-4b28-b46e-5c15cfe50146) |
 | 6 | []() |
 | 7 | []() |
