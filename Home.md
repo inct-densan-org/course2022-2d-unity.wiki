@@ -11,4 +11,5 @@
 | 4 | [主人公の基本操作を実装しよう](https://inct-densan.kibe.la/shared/entries/54f6b365-e7f4-462f-803f-747e60ca0718) |
 | 5 | [敵を実装しよう](https://inct-densan.kibe.la/shared/entries/bf95cf27-35ef-4b28-b46e-5c15cfe50146) |
 | 6 | [敵の動作を実装する・カメラがプレイヤーを追従するようにする](https://inct-densan.kibe.la/shared/entries/1de55cbb-1b11-41c0-b395-9bcdca72c3ef) |
-| 7 | []() |
+| 7 | [HPとスコアを実装する！](https://inct-densan.kibe.la/shared/entries/ab7928e4-0eb5-47ed-9bd1-b8f6721b769c) |
+| 8 | [アニメーションさせよう](https://inct-densan.kibe.la/shared/entries/37dd02d7-d91f-4f21-b697-9868342fb877) |
